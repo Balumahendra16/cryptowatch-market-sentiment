@@ -1,0 +1,9 @@
+symbol,name,category
+BTC,Bitcoin,Layer1
+ETH,Ethereum,Layer1
+SOL,Solana,Layer1
+BNB,BNB,Exchange
+XRP,XRP,Payments
+ADA,Cardano,Layer1
+DOGE,Dogecoin,Meme
+LINK,Chainlink,Oracle

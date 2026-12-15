@@ -1,0 +1,70 @@
+{
+  "price_counts": {
+    "duplicate_price_rows_removed": 30,
+    "unit_errors_detected": 7,
+    "unit_rows_fixed": 7,
+    "unit_rows_dropped": 0,
+    "high_low_swaps": 8,
+    "stale_rows_removed": 11,
+    "blank_volume_unknown": 34,
+    "clean_rows": 4300,
+    "parse_failures": {
+      "symbol": 0,
+      "date": 0,
+      "open": 0,
+      "high": 0,
+      "low": 0,
+      "close": 0,
+      "volume_usd": 0
+    }
+  },
+  "post_counts": {
+    "exact_duplicate_ids_removed": 501,
+    "near_duplicate_posts_removed": 977,
+    "posts_after_dedup": 32426,
+    "bot_like_posts": 3748,
+    "english_posts": 27568
+  },
+  "grid_rows": 4368,
+  "missing_days": {
+    "ADA": 11,
+    "BNB": 9,
+    "BTC": 8,
+    "DOGE": 8,
+    "ETH": 8,
+    "LINK": 9,
+    "SOL": 11,
+    "XRP": 4
+  },
+  "median_human_posts": {
+    "ADA": 3.0,
+    "BNB": 3.0,
+    "BTC": 12.0,
+    "DOGE": 5.0,
+    "ETH": 7.0,
+    "LINK": 3.0,
+    "SOL": 5.0,
+    "XRP": 5.0
+  },
+  "trusted_day_share": {
+    "ADA": 0.5714,
+    "BNB": 0.6264,
+    "BTC": 0.9982,
+    "DOGE": 0.8516,
+    "ETH": 0.9817,
+    "LINK": 0.4707,
+    "SOL": 0.8663,
+    "XRP": 0.8388
+  },
+  "average_pairwise_return_corr": 0.43045551587887104,
+  "max_drawdown": {
+    "BTC": -0.55577473069647,
+    "ETH": -0.42837991908850725,
+    "SOL": -0.5281458583641743,
+    "BNB": -0.25417122345445275,
+    "XRP": -0.7835016669591156,
+    "ADA": -0.6806428071940445,
+    "DOGE": -0.5416070058582495,
+    "LINK": -0.44880086002539754
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "row_counts": {
+    "coins": 8,
+    "prices_daily": 4300,
+    "daily_sentiment": 4245,
+    "posts_scored": 28094
+  },
+  "foreign_key_violations": 0,
+  "pandas_correlations": {
+    "lead: sentiment_t vs return_t+1": [
+      3286,
+      0.048485585275737896
+    ],
+    "same-day: sentiment_t vs return_t": [
+      3283,
+      0.24156815393589193
+    ]
+  },
+  "sql_correlations": {
+    "lead: sentiment_t vs return_t+1": [
+      3286,
+      0.048485585275737875
+    ],
+    "same-day: sentiment_t vs return_t": [
+      3283,
+      0.2415681539358919
+    ]
+  }
+}

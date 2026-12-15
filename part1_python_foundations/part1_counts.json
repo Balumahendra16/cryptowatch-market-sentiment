@@ -1,0 +1,425 @@
+{
+  "price": {
+    "duplicate_price_rows_removed": 30,
+    "blank_volume_unknown": 34,
+    "high_low_swaps": 8,
+    "unit_errors_detected": 7,
+    "unit_rows_fixed": 7,
+    "stale_rows_removed": 11,
+    "clean_rows": 4300,
+    "valid_calendar_days_all_coins": 480
+  },
+  "post": {
+    "blank_engagement_unknown": 1007,
+    "exact_duplicate_ids_removed": 501,
+    "near_duplicate_posts_removed": 977,
+    "posts_after_dedup": 32426,
+    "bot_like_posts": 3748,
+    "english_posts": 27568,
+    "parse_fail_timestamp_utc": 12,
+    "english_scored": 27568,
+    "english_starter_hit_posts": 14874,
+    "english_extended_hit_posts": 19479,
+    "positive_posts": 10662,
+    "neutral_posts": 8791,
+    "negative_posts": 8115
+  },
+  "missing_days": {
+    "ADA": {
+      "missing_days": 11,
+      "longest_missing_run": 5
+    },
+    "BNB": {
+      "missing_days": 9,
+      "longest_missing_run": 1
+    },
+    "BTC": {
+      "missing_days": 8,
+      "longest_missing_run": 1
+    },
+    "DOGE": {
+      "missing_days": 8,
+      "longest_missing_run": 5
+    },
+    "ETH": {
+      "missing_days": 8,
+      "longest_missing_run": 1
+    },
+    "LINK": {
+      "missing_days": 9,
+      "longest_missing_run": 1
+    },
+    "SOL": {
+      "missing_days": 11,
+      "longest_missing_run": 1
+    },
+    "XRP": {
+      "missing_days": 4,
+      "longest_missing_run": 1
+    }
+  },
+  "extension": {
+    "moon": 2.0,
+    "ath": 2.0,
+    "hodling": 1.0,
+    "liquidated": -2.0,
+    "bagholder": -2.0,
+    "lfg": 2.0,
+    "mooning": 2.0,
+    "ngmi": -2.0,
+    "pumping": 1.0,
+    "dumping": -2.0,
+    "wagmi": 2.0,
+    "rugged": -3.0,
+    "fud": -1.0,
+    "rekt": -2.0,
+    "capitulation": -2.0,
+    "\ud83d\ude80": 2.0
+  },
+  "unknown_top_80": [
+    [
+      "\ud83d\ude80",
+      3210
+    ],
+    [
+      "moon",
+      1449
+    ],
+    [
+      "maintenance",
+      801
+    ],
+    [
+      "00",
+      801
+    ],
+    [
+      "utc",
+      801
+    ],
+    [
+      "chart",
+      781
+    ],
+    [
+      "vs",
+      781
+    ],
+    [
+      "attached",
+      781
+    ],
+    [
+      "update",
+      776
+    ],
+    [
+      "last",
+      776
+    ],
+    [
+      "hour",
+      776
+    ],
+    [
+      "around",
+      768
+    ],
+    [
+      "right",
+      768
+    ],
+    [
+      "watching",
+      764
+    ],
+    [
+      "daily",
+      759
+    ],
+    [
+      "discussion",
+      759
+    ],
+    [
+      "thread",
+      759
+    ],
+    [
+      "hours",
+      476
+    ],
+    [
+      "everywhere",
+      476
+    ],
+    [
+      "again",
+      466
+    ],
+    [
+      "hold",
+      462
+    ],
+    [
+      "community",
+      462
+    ],
+    [
+      "exchange",
+      459
+    ],
+    [
+      "lists",
+      459
+    ],
+    [
+      "pair",
+      459
+    ],
+    [
+      "total",
+      450
+    ],
+    [
+      "holders",
+      450
+    ],
+    [
+      "got",
+      447
+    ],
+    [
+      "reaches",
+      439
+    ],
+    [
+      "season",
+      422
+    ],
+    [
+      "who",
+      419
+    ],
+    [
+      "holding",
+      419
+    ],
+    [
+      "ath",
+      384
+    ],
+    [
+      "hodling",
+      383
+    ],
+    [
+      "liquidated",
+      375
+    ],
+    [
+      "crypto",
+      374
+    ],
+    [
+      "quiet",
+      374
+    ],
+    [
+      "bagholder",
+      364
+    ],
+    [
+      "lfg",
+      357
+    ],
+    [
+      "mooning",
+      356
+    ],
+    [
+      "ngmi",
+      354
+    ],
+    [
+      "pumping",
+      352
+    ],
+    [
+      "dumping",
+      349
+    ],
+    [
+      "wagmi",
+      342
+    ],
+    [
+      "rugged",
+      341
+    ],
+    [
+      "fud",
+      335
+    ],
+    [
+      "rekt",
+      334
+    ],
+    [
+      "capitulation",
+      310
+    ],
+    [
+      "week",
+      201
+    ],
+    [
+      "whole",
+      173
+    ],
+    [
+      "feels",
+      173
+    ],
+    [
+      "roadmap",
+      165
+    ],
+    [
+      "12",
+      56
+    ],
+    [
+      "20",
+      49
+    ],
+    [
+      "3",
+      44
+    ],
+    [
+      "5",
+      38
+    ],
+    [
+      "9",
+      38
+    ],
+    [
+      "0",
+      38
+    ],
+    [
+      "17",
+      38
+    ],
+    [
+      "10",
+      37
+    ],
+    [
+      "22",
+      37
+    ],
+    [
+      "8",
+      35
+    ],
+    [
+      "6",
+      35
+    ],
+    [
+      "2",
+      34
+    ],
+    [
+      "1",
+      34
+    ],
+    [
+      "15",
+      32
+    ],
+    [
+      "11",
+      32
+    ],
+    [
+      "4",
+      31
+    ],
+    [
+      "7",
+      31
+    ],
+    [
+      "21",
+      31
+    ],
+    [
+      "13",
+      30
+    ],
+    [
+      "14",
+      30
+    ],
+    [
+      "16",
+      29
+    ],
+    [
+      "18",
+      28
+    ],
+    [
+      "19",
+      28
+    ],
+    [
+      "hai",
+      19
+    ],
+    [
+      "com",
+      13
+    ],
+    [
+      "esta",
+      8
+    ],
+    [
+      "voando",
+      8
+    ],
+    [
+      "hoje",
+      8
+    ]
+  ],
+  "extension_counts": {
+    "moon": 1449,
+    "ath": 384,
+    "hodling": 383,
+    "liquidated": 375,
+    "bagholder": 364,
+    "lfg": 357,
+    "mooning": 356,
+    "ngmi": 354,
+    "pumping": 352,
+    "dumping": 349,
+    "wagmi": 342,
+    "rugged": 341,
+    "fud": 335,
+    "rekt": 334,
+    "capitulation": 310,
+    "\ud83d\ude80": 3210
+  },
+  "trace_not_very_bullish": {
+    "total": -3.0,
+    "hits": 1,
+    "compound": -0.5,
+    "label": "negative"
+  }
+}

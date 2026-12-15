@@ -1,0 +1,205 @@
+{
+  "panel_shape": [
+    4368,
+    31
+  ],
+  "modelling_rows": 3237,
+  "missing_percent": {
+    "sent_roll7": 63.16,
+    "vol_30": 37.52,
+    "vol_regime": 37.52,
+    "sent_change": 36.45,
+    "sent_lag2": 22.64,
+    "sent_lag1": 22.55,
+    "trusted_sentiment": 22.44,
+    "early_avg": 18.04,
+    "vol_7": 11.33,
+    "late_avg": 8.77,
+    "ret_next3": 3.53,
+    "ret_lag1": 3.23,
+    "ret_next": 3.09,
+    "ret": 3.09,
+    "avg_score": 2.82,
+    "n_posts": 2.82,
+    "n_posts_all": 2.82,
+    "avg_score_all": 2.82,
+    "pos_share": 2.82,
+    "neg_share": 2.82,
+    "volume_usd": 2.34,
+    "price_index_100": 1.56,
+    "open": 1.56,
+    "low": 1.56,
+    "close": 1.56,
+    "high": 1.56
+  },
+  "sentiment_skew": -0.010002285091710653,
+  "return_skew": -0.2542452983376613,
+  "iqr_bounds": [
+    -0.08055517149607822,
+    0.0812194706936224
+  ],
+  "iqr_outliers": 112,
+  "lag_profile": [
+    {
+      "k": -7,
+      "correlation": -0.01608786483889441,
+      "n": 3234
+    },
+    {
+      "k": -6,
+      "correlation": 0.022740116192755046,
+      "n": 3249
+    },
+    {
+      "k": -5,
+      "correlation": 0.0599360911810103,
+      "n": 3254
+    },
+    {
+      "k": -4,
+      "correlation": 0.059000628488711765,
+      "n": 3254
+    },
+    {
+      "k": -3,
+      "correlation": 0.11238820636492516,
+      "n": 3260
+    },
+    {
+      "k": -2,
+      "correlation": 0.15423274416645305,
+      "n": 3267
+    },
+    {
+      "k": -1,
+      "correlation": 0.277812031098861,
+      "n": 3275
+    },
+    {
+      "k": 0,
+      "correlation": 0.24156815393589193,
+      "n": 3283
+    },
+    {
+      "k": 1,
+      "correlation": 0.048485585275737896,
+      "n": 3286
+    },
+    {
+      "k": 2,
+      "correlation": 0.01865128466314909,
+      "n": 3277
+    },
+    {
+      "k": 3,
+      "correlation": -0.009468518640721365,
+      "n": 3270
+    },
+    {
+      "k": 4,
+      "correlation": 0.017562744212579296,
+      "n": 3272
+    },
+    {
+      "k": 5,
+      "correlation": 0.002998923002832399,
+      "n": 3273
+    },
+    {
+      "k": 6,
+      "correlation": -0.01619885103061302,
+      "n": 3265
+    },
+    {
+      "k": 7,
+      "correlation": -0.0006486342198391903,
+      "n": 3254
+    }
+  ],
+  "max_k": -1,
+  "same_day_corr": 0.24156815393589193,
+  "lead_corr": 0.048485585275737896,
+  "lead_ci95": [
+    0.009595912392263381,
+    0.087500134206813
+  ],
+  "permutation_p": 0.008995502248875561,
+  "early_late": [
+    {
+      "period": "early (00-11 UTC)",
+      "n_same_day": 3419,
+      "corr_same_day": 0.03387704985705024,
+      "n_next_day": 3419,
+      "corr_next_day": 0.016227151850631675
+    },
+    {
+      "period": "late (12-23 UTC)",
+      "n_same_day": 3806,
+      "corr_same_day": 0.2610353862256869,
+      "n_next_day": 3806,
+      "corr_next_day": 0.04865106200290018
+    }
+  ],
+  "sensitivity": [
+    {
+      "variant": "Extended lexicon; humans; \u22653",
+      "minimum_posts": 3,
+      "n_model": 3237,
+      "lead_corr": 0.048485585275737896,
+      "same_day_corr": 0.24156815393589193
+    },
+    {
+      "variant": "Starter lexicon; humans; \u22653",
+      "minimum_posts": 3,
+      "n_model": 3237,
+      "lead_corr": 0.04946515260553756,
+      "same_day_corr": 0.2221200415833875
+    },
+    {
+      "variant": "Extended lexicon; bots kept; \u22653",
+      "minimum_posts": 3,
+      "n_model": 3303,
+      "lead_corr": 0.03655534001377803,
+      "same_day_corr": 0.19224871871028273
+    },
+    {
+      "variant": "Extended lexicon; humans; \u22652",
+      "minimum_posts": 2,
+      "n_model": 3742,
+      "lead_corr": 0.03531137720217978,
+      "same_day_corr": 0.2225573715590006
+    },
+    {
+      "variant": "Extended lexicon; humans; \u22655",
+      "minimum_posts": 5,
+      "n_model": 2153,
+      "lead_corr": 0.07602669441215854,
+      "same_day_corr": 0.2871199121397011
+    }
+  ],
+  "volatility_regimes": [
+    {
+      "regime": "calm",
+      "n": 658,
+      "correlation": 0.07010372865323077,
+      "lo95": -0.006424307745121383,
+      "hi95": 0.14810092707964564
+    },
+    {
+      "regime": "normal",
+      "n": 710,
+      "correlation": 0.035370020777809826,
+      "lo95": -0.03471878391068081,
+      "hi95": 0.11024799149406209
+    },
+    {
+      "regime": "turbulent",
+      "n": 730,
+      "correlation": 0.010907123226862497,
+      "lo95": -0.05963091583096357,
+      "hi95": 0.08271297958286195
+    }
+  ],
+  "rolling_corr_min": -0.03648427738831169,
+  "rolling_corr_max": 0.15509181029031752
+}
